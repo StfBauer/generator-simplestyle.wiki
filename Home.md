@@ -1,5 +1,20 @@
 # Welcome to the Simple Style Guide
 To use Simply Style guide the following folders are mainly required during your development.
 
+## Prerequisites
+The style guide implementation is based on NodeJS and a [[Yeoman Generator|http://yeoman.io]]. Please make that Yeoman is installed.
+
+## Windows User prerequisites
+In case you haven't installed Python 2.7 or a C++ Runtime please read [[node-gyp requirements|https://github.com/nodejs/node-gyp]] before you begin the installation.
+
+## Installation
+To install the style guide execute the following command.
+
+```npm install -g yo gulp bower generator-simplestyle```
+
+After the installation have been completed the style guide generator can be executed.
+
+/Users/stefanbauer/Desktop/installation-generator-simple-style.png
+
 * [[Important Folders]]
 * [[Working with patterns]]
