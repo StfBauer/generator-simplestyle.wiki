@@ -12,9 +12,10 @@ To install the style guide execute the following command.
 
 ```npm install -g yo gulp bower generator-simplestyle```
 
-After the installation have been completed the style guide generator can be executed.
-
 ![Installation completed](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/installation-generator-simple-style.png?raw=true)
 
+After the installation succeeded you can start to create your first SimpleStyle project.
+
+## General Documentation
 * [[Important Folders]]
 * [[Working with patterns]]
