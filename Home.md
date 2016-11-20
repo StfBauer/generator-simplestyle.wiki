@@ -14,7 +14,7 @@ To install the style guide execute the following command.
 
 After the installation have been completed the style guide generator can be executed.
 
-/Users/stefanbauer/Desktop/installation-generator-simple-style.png
+![Installation completed](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/installation-generator-simple-style.png?raw=true)
 
 * [[Important Folders]]
 * [[Working with patterns]]
