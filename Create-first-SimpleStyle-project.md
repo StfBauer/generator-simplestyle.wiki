@@ -13,3 +13,5 @@ The second option allows to choose how to organise the patterns. If yes will be 
 * pages
 
 After selecting these options some files will be copied to the target directory and `npm install & bower install` will be executed. Once this process have been finished you are ready to create your first style guide.
+
+Now everything is set to create the [[first patterns|Working with patterns]].
