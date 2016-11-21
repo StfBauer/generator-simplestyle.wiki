@@ -8,6 +8,7 @@ gulp gen-config
 ```
 
 This will create a blank file of the configuration and search the `_patterns` folder for existing patterns.
+
 ![recreation SimpleStyle](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/recreate-configuration.png?raw=true)
 
 ## Before you start
