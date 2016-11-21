@@ -18,5 +18,6 @@ After the installation succeeded you can start to create your first SimpleStyle 
 
 ## General Documentation
 * [[Create first SimpleStyle project]]
-* [[Important Folders]]
 * [[Working with patterns]]
+* [[Create advanced patterns]]
+* [[Important Folders]]
