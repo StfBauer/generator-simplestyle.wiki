@@ -24,7 +24,7 @@ This will execute concurrent tasks on the current project folder as well as open
 
 Now you are ready to create your first pattern. Simple open the current folder in your favorite code editor.
 
-## Create a pattern
+## Create and modify pattern
 To create a new pattern simply add a new file to the folder 'app/_patterns' and save it with the extension `.hbs`. 
 
 ![second atom](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/second-atom.png?raw=true)
