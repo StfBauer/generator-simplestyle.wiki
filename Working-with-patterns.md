@@ -25,4 +25,12 @@ This will execute concurrent tasks on the current project folder as well as open
 Now you are ready to create your first pattern. Simple open the current folder in your favorite code editor.
 
 ## Create a pattern
-To create a new pattern simply add a new file to the folder 'app/_patterns' and save it with the extension `.hbs`. The new file 
+To create a new pattern simply add a new file to the folder 'app/_patterns' and save it with the extension `.hbs`. 
+
+![second atom](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/second-atom.png?raw=true)
+
+SimpleStyle picks up the new file and adds it automatically to the configuration.
+
+![SimpleStyle add files to config](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/second-atom-simplestyle.png?raw=true)
+
+In addition the new template will be precompiled using Handlebars.
