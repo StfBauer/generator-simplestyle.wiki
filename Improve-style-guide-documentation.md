@@ -34,4 +34,3 @@ Each pattern contains a `title`, `description`, `filename` and `filepath` those 
 
 These changes reflect directly on the user interface of the style guide. The pattern will be shown like this.
 
-![Show additional information](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/additional-information-style-guide.png?raw=true)
