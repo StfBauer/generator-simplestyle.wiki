@@ -7,7 +7,7 @@ The following sample of the json configuration file shows the patterns and the f
     {
       "title": "01-pattern-file",
       "description": "",
-      "filename": "01-pattern.hbs",
+      "filename": "01-pattern",
       "filepath": "atoms/01-pattern.hbs"
     },
     {
@@ -23,11 +23,15 @@ Each pattern contains a `title`, `description`, `filename` and `filepath` those 
 {
   "patterns": [
     {
-      "title": "First pattern file",
+      "title": "My superb first pattern file",
       "description": "This pattern shows the first file in my style guide",
-      "filename": "01-pattern.hbs",
+      "filename": "01-pattern",
       "filepath": "atoms/01-pattern.hbs"
     },
     {
       "title": "01-your-first-atom",
 ```
+
+These changes reflect directly on the user interface of the style guide. The pattern will be shown like this.
+
+![Show additional information](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/additional-information-style-guide.png?raw=true)
