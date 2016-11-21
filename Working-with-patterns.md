@@ -3,7 +3,7 @@ In general the style guide is based on Handlebars and use handlebar templates wi
 ## Re-/Create configuration
 In case the configuration file gets corrupted you can simple recreate a new file with all patterns. Before a new file will be created it is recommended to backup the current configuration. Simply rename or copy the file `app/_config/pattern.conf.json` to any other name. After the current configuration has been backup the following gulp task needs to be executed.
 
-```
+```bash
 gulp gen-config
 ```
 
