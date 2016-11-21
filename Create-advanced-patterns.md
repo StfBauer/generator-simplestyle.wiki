@@ -38,4 +38,19 @@ The result of the combination of both templates should be displayed in the style
 
 ![combined patterns](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/combine-patterns.png?raw=true)
 
+## Additional considerations
+One recommended practice is to organise sibling patterns in the same sub folder. The following structure give an indication how this can be done.
 
+* atoms/01-text-elements
+    * /01-paragraph.hbs
+    * /02-lead-paragraph.hbs
+    * /03-headlines.hbs
+    * /04-code.hbs
+    * /05-hyperlinks.hbs
+* atoms/02-table-variants
+    * /01-table-variant-01.hbs
+    * /02-table-variant-02.hbs
+    * /03-table-variant-03.hbs
+    * /04-table-variant-04.hbs
+
+With this simple naming convention the patterns in the configuration will be automatically sorted and appear in the style guide in the correct order otherwise the patterns needs to be sorted manually.
