@@ -9,3 +9,19 @@ gulp gen-config
 
 This will create a blank file of the configuration and search the `_patterns` folder for existing patterns.
 ![recreation SimpleStyle](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/recreate-configuration.png?raw=true)
+
+## Before you start
+SimpleStyle use gulp task to detect changes in the files and update the configuration or the styles used in the style guide. To monitor file system changes simply execute the following gulp task before you begin working.
+
+```
+gulp serve
+```
+
+This will execute concurrent tasks on the current project folder as well as open your default web browser.
+
+![First run SimpleStyle](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/first-run-simplestyle.png?raw=true)
+
+Now you are ready to create your first pattern. Simple open the current folder in your favorite code editor.
+
+## Create a pattern
+To create a new pattern simply add a new file to the folder 'app/_patterns' and save it with the extension `.hbs`. The new file 
