@@ -9,7 +9,6 @@ The use of Handlebars allows to merge simple patterns together to more advanced 
             "filename": "01-your-first-atom",
             "filepath": "atoms/01-your-first-atom.hbs"
         },
-...
 ```
 
 The filename of a pattern can be used for reference when patterns should be combined together. The following file is an example for the first pattern.
