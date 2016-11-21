@@ -1,0 +1,20 @@
+The core element of this style guide is the configuration file stored in `app/_config/pattern.conf.json`. Whenever a new pattern will be added, deleted or renamed this fill will be updated. If the pattern that was modified already existed only the filepath and the file name will be updated. The title and description will stay untouched.
+The following sample of the json configuration file shows the patterns and the first element.
+
+```json
+{
+  "patterns": [
+    {
+      "title": "01-pattern-file",
+      "description": "",
+      "filename": "01-pattern.hbs",
+      "filepath": "atoms/01-pattern.hbs"
+    },
+    {
+      "title": "01-your-first-atom",
+```
+
+Each pattern contains a `title`, `description`, `filename` and `filepath` those information will be auto-generated through the gulp tasks. `filename` and `filepath` shouldn't be touch because those are the mandatory field to identify the pattern. In case the file name needs to be renamed simply rename the file. The gulp task will update the file name automatically in the configuration file.
+
+## Change Title and Description
+`Title` and `Description` can be modified to any important information that describe the pattern.
