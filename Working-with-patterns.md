@@ -33,4 +33,6 @@ SimpleStyle picks up the new file and adds it automatically to the configuration
 
 ![SimpleStyle add files to config](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/second-atom-simplestyle.png?raw=true)
 
-In addition the new template will be precompiled using Handlebars.
+In addition the new template will be precompiled using Handlebars and the browser will be refreshed. From now on whenever a the pattern file will be changed it will be automatically pre-compiled and the browser will be refreshed.
+
+![modify pattern](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/modify-pattern.png?raw=true)
