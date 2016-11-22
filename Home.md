@@ -16,7 +16,7 @@ To install the style guide execute the following command.
 
 After the installation succeeded you can start to create your first SimpleStyle project.
 
-## General Documentation
+## Documentation
 * [[Create first SimpleStyle project]]
 * [[Working with patterns]]
 * [[Create advanced patterns]]
