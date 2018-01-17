@@ -1,21 +1,23 @@
-# Create first SimpleStyle Project
+To create a new project open your terminal of choice (PowerShell, cmd, bash, zsh).
 
-To create a new project open your terminal of choice (PowerShell, cmd, bash, zsh) and exectute:
+First create a new folder and change to this folder. Now execute the following command.
 
-```yo simplestyle```
+```sh
+yo simplestyle
+```
 
 This will launch the wizard that creates the base structure and setup of your project.
 
 ![First SimpleStyle Project](./assets/01-first-project-wizard.png)
 
-The first option is used to give the project a name. This name will be automatically injected in the ```index.html```.
-The second option allows to choose how to organise the patterns. If yes will be selected the following folder will be created in the folder `app/_patterns`.
-* atoms
-* molecules
-* organism
-* templates
-* pages
+The current SimpleStyle supports the following options:
 
-After selecting these options some files will be copied to the target directory and `npm install & bower install` will be executed. Once this process have been finished you are ready to create your first style guide.
+* SASS  
+If unselected only plain CSS can be used
+* TypeScript
+TypeScript compiler won't be installed to generator
+* jQuery  
+In addition to TypeScript jQuery can be added by default to the generator.
 
-Now everything is set to create the [[first patterns|Working with patterns]].
+After the selection the required files gets copied to the project folder and the  NodeJS packages gets installed.
+In case [Yarn](https://yarnpkg.com/en/) is installed all packages will be installed through this package manager, otherwise [NPM](https://www.npmjs.com) is used.
