@@ -1,8 +1,12 @@
-To create your first SimpleStyle project simply execute.
+# Create first SimpleStyle Project
+
+To create a new project open your terminal of choice (PowerShell, cmd, bash, zsh) and exectute:
 
 ```yo simplestyle```
 
-![First SimpleStyle Project](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/first-simple-style-project.png?raw=true)
+This will launch the wizard that creates the base structure and setup of your project.
+
+![First SimpleStyle Project](./assets/01-first-project-wizard.png)
 
 The first option is used to give the project a name. This name will be automatically injected in the ```index.html```.
 The second option allows to choose how to organise the patterns. If yes will be selected the following folder will be created in the folder `app/_patterns`.
