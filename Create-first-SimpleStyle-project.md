@@ -12,12 +12,15 @@ This will launch the wizard that creates the base structure and setup of your pr
 
 The current SimpleStyle supports the following options:
 
-* SASS  
+* **SASS**
 If unselected only plain CSS can be used
-* TypeScript
+* **TypeScript**
 TypeScript compiler won't be installed to generator
-* jQuery  
+* **jQuery**
 In addition to TypeScript jQuery can be added by default to the generator.
 
 After the selection the required files gets copied to the project folder and the  NodeJS packages gets installed.
 In case [Yarn](https://yarnpkg.com/en/) is installed all packages will be installed through this package manager, otherwise [NPM](https://www.npmjs.com) is used.
+
+![After installation](./assets/02-yarn-installed-package.png)
+
