@@ -54,3 +54,40 @@ One recommended practice is to organise sibling patterns in the same sub folder.
     * /04-table-variant-04.hbs
 
 With this simple naming convention the patterns in the configuration will be automatically sorted and appear in the style guide in the correct order otherwise the patterns needs to be sorted manually.
+
+## Reuse patterns in patterns
+The benefit that SimpleStyle used Handlebars to compile and display the patterns brings other benefits too. All pattern defined is also registered as a partial template. This way it is possible to reuse already define patterns in other patterns. The default files provided by the generator already make use of the method.
+The file `atoms/01-atom.hbs` is the smallest piece of pattern, this is also included embedded in the molecule `molecules/01-molecule.hbs`. This molecule is embedded in the organism `organism/01-organism.hbs`. This organism is then included in the template `template/01-template.hbs` and this file is finally include on the page `page/01-page.hbs`.
+The file `01-atom.hbs` contains the following code:
+
+```html
+<!-- First Atom -->
+<p>This is the first atom which uses the data stored in the `_data` folder.
+    <br>
+    <br>
+    <br> By the way the following hyperlink use data that data binding:
+    <br>
+    <a href="{{ href }}">{{ title }}</a>
+</p>
+<!-- /First Atom -->
+
+To embedded this files in the file `01-template.hbs` the following code is required.
+
+```
+
+To make use of this file `01-atom` in the `01-template` the following code is required.
+
+```handlebars
+<!-- First Molecule -->
+This molecule uses an atom. {{> 01-atom }}
+<!-- /First Molecule -->
+```
+
+Like mentioned before every template get also compiled to a partial handlebar template. The part that actually makes the embedding is the following part of the previously shown code.
+
+```
+{{> 01-atom }}
+```
+
+The name in of the partial template is set to `01-atom` this name needs to be wrapped up in curly braces. The opening braces also requires the greater than sign.
+This follows exactly the pattern for [partial Handlebar templates](http://handlebarsjs.com/partials.html).
