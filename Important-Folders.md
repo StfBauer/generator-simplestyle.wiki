@@ -1,5 +1,3 @@
-# Important Folders
-
 ## ./app
 All your source code configurations of the Simple Style Guide.
 ## ./app/_config
