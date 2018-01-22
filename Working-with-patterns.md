@@ -4,12 +4,12 @@ In general the style guide is based on Handlebars and use handlebar templates wi
 In case the configuration file gets corrupted you can simple recreate a new file with all patterns. Before a new file will be created it is recommended to backup the current configuration. Simply rename or copy the file `app/_config/pattern.conf.json` to any other name. After the current configuration has been backup the following gulp task needs to be executed.
 
 ```bash
-gulp gen-config
+gulp ssg:config
 ```
 
 This will create a blank file of the configuration and search the `_patterns` folder for existing patterns.
 
-![recreation SimpleStyle](https://github.com/StfBauer/generator-simplestyle/blob/master/assets/recreate-configuration.png?raw=true)
+![recreation SimpleStyle](./assets/03-gen-configuration.png)
 
 ## Before you start
 SimpleStyle use gulp task to detect changes in the files and update the configuration or the styles used in the style guide. To monitor file system changes simply execute the following gulp task before you begin working.
