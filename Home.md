@@ -24,3 +24,9 @@ In case [Yarn](https://yarnpkg.com/en/) is installed all packages will be instal
 
 ![After installation](./assets/02-yarn-installed-package.png)
 
+## Documentation
+* [[Create first SimpleStyle project]]
+* [[Working with patterns]]
+* [[Create advanced patterns]]
+* [[Important Folders]]
+* [[Data Binding with SimpleStyle]]
