@@ -38,4 +38,4 @@ Now you are ready to get started.
 * [[Working with patterns]]
 * [[Create advanced patterns]]
 * [[Important Folders]]
-* [[Data Binding|data-binding]]
+* [[Data Binding with SimpleStyle]]
