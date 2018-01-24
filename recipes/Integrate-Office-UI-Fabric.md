@@ -7,7 +7,7 @@ npm install office-ui-fabric-code --save-dev
 This will install Office UI Fabric to the development dependencies. Once installed open the HTLM `app/index.html` and insert the following line of code in the head section.
 
 ```html
-<link rel="stylesheet" href="/office-ui-fabric-core/css/fabric.css" type="text/css">
+<link rel="stylesheet" href="/office-ui-fabric-core/dist/css/fabric.css" type="text/css">
 ```
 
 The resulting HTML should then look like this.
