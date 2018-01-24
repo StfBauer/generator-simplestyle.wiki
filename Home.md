@@ -39,3 +39,6 @@ Now you are ready to get started.
 * [[Create advanced patterns]]
 * [[Important Folders]]
 * [[Data Binding with SimpleStyle]]
+
+## Recipies
+* [[Integrate Office UI Fabric|recipies/Integrate-Office-UI-Fabric]]
