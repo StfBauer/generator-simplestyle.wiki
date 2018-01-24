@@ -41,4 +41,4 @@ Now you are ready to get started.
 * [[Data Binding with SimpleStyle]]
 
 ## Recipies
-* [[Integrate Office UI Fabric|recipies/Integrate-Office-UI-Fabric]]
+* [[Integrate Office UI Fabric]]
