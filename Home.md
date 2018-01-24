@@ -34,11 +34,11 @@ After the installation succeeded you can start to create your first SimpleStyle 
 Now you are ready to get started.
 
 ## Documentation
-* Create first SimpleStyle project
+* [[Create first SimpleStyle project]]
 * [[Working with patterns]]
 * [[Create advanced patterns]]
 * [[Important Folders]]
 * [[Data Binding with SimpleStyle]]
 
 ## Recipies
-* [[Integrate Office UI Fabric|recipies/Integrate-Office-UI-Fabric]]
+* [[recipies/Integrate-Office-UI-Fabric|Integrate Office UI Fabric]]
