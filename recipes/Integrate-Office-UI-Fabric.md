@@ -12,4 +12,4 @@ This will install Office UI Fabric to the development dependencies. Once install
 
 The resulting HTML should then look like this.
 
-![Installation completed](../assets/05-office-ui-fabric-integration.png)
+![Office UI Fabric integrated](https://github.com/StfBauer/generator-simplestyle/wiki/assets/05-office-ui-fabric-integration.png)
